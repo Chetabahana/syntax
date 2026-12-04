@@ -1,300 +1,192 @@
----
-sort: 26
-spin: 35
-span: 
-suit: 139
-description: 
----
-# Grand Unified Theory (syntax)
+# Prime Unit Identity
 
-Grand Unified Theory (GUT) is successful in describing the four forces as distinct under normal circumstances, but connected in fundamental ways.
- 
+We are going to assign prime identity as a ***standard model*** that attempts to stimulate a quantum field model called ***[eQuantum](https://github.com/eq19)*** for _[the four (4) known fundamental forces](https://en.wikipedia.org/wiki/Fundamental_interaction)_.
+
 {% include list.liquid all=true %}
 
-GUT is also successful in describing a system of carrier particles for all four forces, but there is much to be done, particularly in the realm of gravity.
+This presentation was inspired by [theoretical works](https://github.com/eq19/maps/files/13468466/OU1938-Y1.1.pdf) from _[Hideki Yukawa](https://en.wikipedia.org/wiki/Hideki_Yukawa)_ who in 1935 had predicted the existence of _[mesons as the carrier particles](https://en.wikipedia.org/wiki/Meson)_ of strong nuclear force.
 
-## User Profiles 
+## Addition Zones
 
-[<img width="149" alt="Capture-49" src="https://github.com/eq19/maps/assets/8466209/0809795a-ae31-495c-89d4-d5a56bc51d99">](https://oprassn.org/a-problem-in-the-electroweak-theory/)
-
-![Triangle_diagram](https://github.com/eq19/maps/assets/8466209/916c3bc0-c186-4f4b-b66b-17adb0364686)
-
-![images](https://github.com/eq19/maps/assets/8466209/db0c928d-3737-4c0d-ba80-f6c4c764e675)
-
-![Electroweak svg (1)](https://github.com/eq19/maps/assets/8466209/ee076e8d-f300-472b-b9f3-08ffc989483e)
-
-![image](https://github.com/eq19/maps/assets/36441664/67e4cc85-97e2-4e67-8b69-793a382e7149)
-
-![image](https://github.com/eq19/maps/assets/36441664/37c92ad8-99ee-4137-a7e3-3273d973cf1b)
-
-## Unification
-
-```txt
-$True Prime Pairs:
-(5,7$True Prime Pairs:
-(5,7), (11,13), (17,19)
-
-     |    168    |    618    |
------+-----+-----+-----+-----+                                             ---
- 19¨ |  3¨ |  4¨ |  6¨ |  6¨ | 4¤  ----->  assigned to "id:30"             19¨
------+-----+-----+-----+-----+                                             ---
- 17¨ | {5¨}| {3¨}|  2¨ |  7¨ | 4¤  ----->  assigned to "id:31"              |
-     +-----+-----+-----+-----+                                              |
-{12¨}|  6¨ |  6¨ |  2¤ (M & F)     ----->  assigned to "id:32"              |
-     +-----+-----+-----+                                                    |
- 11¨ |  3¨ | {3¨}| {5¨}| 3¤  --->  Np(33)  assigned to "id:33"  ----->  👉 77¨
------+-----+-----+----+-----+                                              |
- 19¨ |  4¨ |  4¨ |  5¨ |  6¨ | 4¤  ----->  assigned to "id:34"              |
-     +-----+-----+-----+-----+                                              |
-{18¨}|  ❓ |  ❓ |  ❓ | 3¤ ✔️     ----->  assigned to "id:35"              |
-     +-----+-----+-----+-----+-----+-----+-----+-----+-----+               ---
- 43¨ |  .. |  .. |  .. |  .. |  .. |  .. |  .. |  .. |  .. | 9¤ (C1 & C2)  43¨
------+-----+-----+-----+-----+-----+-----+-----+-----+-----+               ---
-139¨ |  1     2     3  |  4     5     6  |  7     8     9  |
-                    Δ                 Δ                 Δ       
-```
-
-[![GUTs - The Unification of Forces.pdf](https://github.com/eq19/maps/assets/8466209/dadce6fe-aa9c-4f00-98cc-5ce7c9d992d5)](https://github.com/eq19/maps/files/13936301/CP_33.6.GUTs.-.The.Unification.of.Forces_pg1460-1463.pdf)
-
-```txt
-$True Prime Pairs:
-(5,7$True Prime Pairs:
-(5,7), (11,13), (17,19)
-
-     |    168    |    618    |
------+-----+-----+-----+-----+                                             ---
- 19¨ |  3¨ |  4¨ |  6¨ |  6¨ | 4¤  ----->  assigned to "id:30"             19¨
------+-----+-----+-----+-----+                                             ---
- 17¨ | {5¨}| {3¨}|  2¨ |  7¨ | 4¤  ----->  assigned to "id:31"              |
-     +-----+-----+-----+-----+                                              |
-{12¨}|  6¨ |  6¨ |  2¤ (M & F)     ----->  assigned to "id:32"              |
-     +-👇--+-👇--+-----+                                                    |
- 11¨ |  3¨ | {3¨}| {5¨}| 3¤  --->  Np(33)  assigned to "id:33"  ----->  👉 77¨
------+-👇--+-👇--+----+-----+                                              |
- 19¨ |  4¨ |  4¨ |  5¨ |  6¨ | 4¤  ----->  assigned to "id:34"              |
-     +-----+-----+-----+-----+                                              |
-{18¨}|  ❓ |  ❓ |  .. | 3¤ ✔️     ----->  assigned to "id:35"              |
-     +-----+-----+-----+-----+-----+-----+-----+-----+-----+               ---
- 43¨ |  .. |  .. |  .. |  .. |  .. |  .. |  .. |  .. |  .. | 9¤ (C1 & C2)  43¨
------+-----+-----+-----+-----+-----+-----+-----+-----+-----+               ---
-139¨ |  1     2     3  |  4     5     6  |  7     8     9  |
-                    Δ                 Δ                 Δ       
-```
-
-![Figure_34_06_03](https://github.com/eq19/maps/assets/8466209/1ba3a1f3-2679-45bd-924b-86ed1435273c)
-
-```txt
-$True Prime Pairs:
-(5,7$True Prime Pairs:
-(5,7), (11,13), (17,19)
-
-     |    168    |    618    |
------+-----+-----+-----+-----+                                             ---
- 19¨ |  3¨ |  4¨ |  6¨ |  6¨ | 4¤  ----->  assigned to "id:30"             19¨
------+-----+-----+-----+-----+                                             ---
- 17¨ | {5¨}| {3¨}|  2¨ |  7¨ | 4¤  ----->  assigned to "id:31"              |
-     +-----+-----+-----+-----+                                              |
-{12¨}|  6¨ |  6¨ |  2¤ (M & F)     ----->  assigned to "id:32"              |
-     +-👇--+-👇--+-👇--+                                                    |
- 11¨ |  3¨ | {3¨}| {5¨}| 3¤  --->  Np(33)  assigned to "id:33"  ----->  👉 77¨
------+-👇--+-👇--+-👇--+-----+                                              |
- 19¨ |  4¨ |  4¨ |  5¨ |  6¨ | 4¤  ----->  assigned to "id:34"              |
-     +-----+-----+-----+-----+                                              |
-{18¨}|  ❓ |  ❓ |  .. | 3¤ ✔️     ----->  assigned to "id:35"              |
-     +-----+-----+-----+-----+-----+-----+-----+-----+-----+               ---
- 43¨ |  .. |  .. |  .. |  .. |  .. |  .. |  .. |  .. |  .. | 9¤ (C1 & C2)  43¨
------+-----+-----+-----+-----+-----+-----+-----+-----+-----+               ---
-139¨ |  1     2     3  |  4     5     6  |  7     8     9  |
-                    Δ                 Δ                 Δ       
-```
-
-![The-strong-force-is-complicated-since-observable-particles-that-feel-the-strong-force](https://github.com/eq19/maps/assets/8466209/84f82f32-5e46-42ab-9123-740791d98b41)
-
-```txt
-$True Prime Pairs:
-(5,7$True Prime Pairs:
-(5,7), (11,13), (17,19)
-
-     |    168    |    618    |
------+-----+-----+-----+-----+                                             ---
- 19¨ |  3¨ |  4¨ |  6¨ |  6¨ | 4¤  ----->  assigned to "id:30"             19¨
------+-----+-----+-----+-----+                                             ---
- 17¨ | {5¨}| {3¨}|  2¨ |  7¨ | 4¤  ----->  assigned to "id:31"              |
-     +-----+-----+-----+-----+                                              |
-{12¨}|  6¨ |  6¨ |  2¤ (M & F)     ----->  assigned to "id:32"              |
-     +-----+-----+-👇--+                                                    |
- 11¨ |  3¨ | {3¨}| {5¨}| 3¤  --->  Np(33)  assigned to "id:33"  ----->  👉 77¨
------+-----+-----+-👇--+-----+                                              |
- 19¨ |  4¨ |  4¨ |  5¨ |  6¨ | 4¤  ----->  assigned to "id:34"              |
-     +-👇--+-👇--+-----+-----+                                              |
-{18¨}|  5¨ |  5¨ |  .. | 3¤ ✔️     ----->  assigned to "id:35"              |
-     +-----+-----+-----+-----+-----+-----+-----+-----+-----+               ---
- 43¨ |  .. |  .. |  .. |  .. |  .. |  .. |  .. |  .. |  .. | 9¤ (C1 & C2)  43¨
------+-----+-----+-----+-----+-----+-----+-----+-----+-----+               ---
-139¨ |  1     2     3  |  4     5     6  |  7     8     9  |
-                    Δ                 Δ                 Δ       
-```
-
-![CCJanFeb23_EFT_fermi-635x206](https://github.com/eq19/maps/assets/8466209/cec8dcb7-cde3-4e40-9065-56d7331a121f)
-
-```txt
-$True Prime Pairs:
-(5,7$True Prime Pairs:
-(5,7), (11,13), (17,19)
-
-     |    168    |    618    |
------+-----+-----+-----+-----+                                             ---
- 19¨ |  3¨ |  4¨ |  6¨ |  6¨ | 4¤  ----->  assigned to "id:30"             19¨
------+-----+-----+-----+-----+                                             ---
- 17¨ | {5¨}| {3¨}|  2¨ |  7¨ | 4¤  ----->  assigned to "id:31"              |
-     +-----+-----+-----+-----+                                              |
-{12¨}|  6¨ |  6¨ |  2¤ (M & F)     ----->  assigned to "id:32"              |
-     +-----+-----+-----+                                                    |
- 11¨ |  3¨ | {3¨}| {5¨}| 3¤  --->  Np(33)  assigned to "id:33"  ----->  👉 77¨
------+-----+-----+-----+-----+                                              |
- 19¨ |  4¨ |  4¨ |  5¨ |  6¨ | 4¤  ----->  assigned to "id:34"              |
-     +-----+-----+-----+-----+                                              |
-{18¨}|  5¨ |  5¨ |  8¨ | 3¤ ✔️     ----->  assigned to "id:35"              |
-     +-----+-----+-----+-----+-----+-----+-----+-----+-----+               ---
- 43¨ |  .. |  .. |  .. |  .. |  .. |  .. |  .. |  .. |  .. | 9¤ (C1 & C2)  43¨
------+-----+-----+-----+-----+-----+-----+-----+-----+-----+               ---
-139¨ |  1     2     3  |  4     5     6  |  7     8     9  |
-                    Δ                 Δ                 Δ       
-```
-
-## Black Hole
-
-![main-qimg-6874830a97ce37b0b02cc3ae3d2268f1](https://github.com/eq19/maps/assets/8466209/d2e19618-dbba-4c29-b03c-8a4a3bdc0bcd)
-
-![1591890434759](https://github.com/eq19/maps/assets/8466209/f70d88d5-6d21-42ce-baea-131a52b0fcaf)
-
-![I4dae](https://github.com/eq19/maps/assets/8466209/646da007-9322-4468-b36a-d73016a129b0)
-
-![](https://user-images.githubusercontent.com/36441664/81162523-874d5200-8fb7-11ea-9b66-65f476bc5427.jpg)
-
-```txt
-E = mc²
-m = E = mc²
-m = E/c²
-
-c = 1 light-second
-  = 1000 years x L / t
-  = 12,000 months x 2152612.336257 km / 86164.0906 sec
-  = 299,792.4998 km / sec
-
-Note:
-1 year = 12 months
-1000 years = 12,000 months
-Te = earth revolution = 365,25636 days
-R = radius of moon rotation to earth = 384,264 km
-V = moon rotation speed = 2πR/Tm = 3682,07 km/hours
-Ve = excact speed = V cos (360° x Tm/Te) = V cos 26,92848°
-Tm = moon revolution (sidereal) = 27,321661 days = 655,719816 hours
-t = earth rotation (sinodik) = 24 hours = 24 x 3600 sec = 86164.0906 sec
-L = Ve x Tm = 3682,07 km/hours x cos 26,92848° x 655,71986 = 2152612.336257 km
-
-Conclusion:
-π(π(π(π(π(32(109²-89²)))))) Universe vs Parallel vs Multiverse (via blackhole)
-   👇
-π(π(π(π(32(109²-89²))))) Galaxies vs Universe vs Parallel (gap in 2nd-level)
-   👇
-π(π(π(32(109²-89²)))) Sun vs Galaxies vs Universe (2nd gap in 1st-level)
-   👇
-π(π(32(109²-89²))) Moon vs Sun vs Galaxies (1st-gap via dark matter)
-   👇
-|--👇---------------------------- 2x96 ---------------------|
-|--👇----------- 7¤ ---------------|---------- 5¤ ----------|
-|- π(32(109²-89²))=109² -|-- {36} -|-------- {103} ---------|
-+----+----+----+----+----+----+----+----+----+----+----+----+
-|  5 |  7 | 11 |{13}| 17 | 19 | 17 |{12}| 11 | 19 | 18 |{43}|
-+----+----+----+----+----+----+----+----+----+----+----+----+ 
-|--------- {53} ---------|---- {48} ----|---- {48} ----|109²-89² 👉 Unknown
-|---------- 5¤ ----------|------------ {96} -----------|-1¤-|
-|-------- Bosons --------|---------- Fermions ---------|-- Graviton
-|-- Sun Orbit (7 days) --|--- Moon Orbit (12 months) --| (11 Galaxies)
-|------------ Part of 1 Galaxy (Milky Way) ------------| Non Milky Way 👉 Σ=12
-```
-
-![](https://user-images.githubusercontent.com/8466209/206956260-f8c3647a-232c-470e-8c0b-e93a6fea14f7.png)
-
-[![main-qimg-2d9e529abca58e22d8abc805a24b27bd](https://github.com/eq19/maps/assets/8466209/119974da-4e09-4bfb-812c-fd5950a9ba90)](https://qr.ae/pKqEOa)
-
-## How water is formed
+Here we would like to explain the way of said prime identity on getting the [arithmetic expression](https://youtu.be/S9oPqBeSsZA) of an ***individual unit identity*** such as a taxicab number below.
 
 ```note
-Finally, there exist scenarios in which there could actually be more than [4D of spacetime](https://en.wikipedia.org/wiki/PMNS_matrix). String theories require extra dimensions of spacetime for their mathematical consistency. In string theory, spacetime is ***[26-dimensional](https://github.com/eq19/maps/files/13904636/0102042.pdf)***, while in superstring theory it is 10-dimensional, and in M-theory it is 11-dimensional.
-[![String theory](https://user-images.githubusercontent.com/8466209/229411952-b42cd7a1-4962-44c7-960a-bf9077713de5.png)](https://en.wikipedia.org/wiki/String_theory#Extra_dimensions)
-
-These are situations where theories in two or three spacetime dimensions are no more useful. This classification theorem identifies several infinite families of groups as well as ***26 additional groups*** which do not fit into any family. _([Wikipedia](https://en.wikipedia.org/wiki/String_theory))_
+It is a taxicab number, and is variously known as Ramanujan's number and the Ramanujan-Hardy number, after an anecdote of the British mathematician _[GH Hardy](https://en.wikipedia.org/wiki/G._H._Hardy)_ when he visited Indian mathematician _[Srinivasa Ramanujan](https://en.wikipedia.org/wiki/Srinivasa_Ramanujan)_ in hospital _([Wikipedia](https://en.wikipedia.org/wiki/1729_(number)))_.
 ```
 
-***[(6 + 6) x 6] + [6 + (6 x 6)] = 72 + 42 = 71 + 42 + 1 = 114 objects***
+[![Ramanujan-Hardy number](https://user-images.githubusercontent.com/36441664/103107461-173c2b00-4671-11eb-962c-da7e9eab022e.png)](https://en.wikipedia.org/wiki/1729_(number))
 
-```
-The Prime Recycling ζ(s):
-(2,3), (29,89), (36,68), (72,42), (100,50), (2,3), (29,89), ...**infinity**
-----------------------+-----+-----+-----+                                    ---
-     7 --------- 1,2:1|   1 |  30 |  40 | 71 (2,3) ‹-------------@----        |
-     |                +-----+-----+-----+-----+                        |      |
-     |  8 ‹------  3:2|   1 |  30 |  40 |  90 | 161 (7) ‹---           |      5¨  encapsulation
-     |  |             +-----+-----+-----+-----+             |          |      |
-     |  |  6 ‹-- 4,6:3|   1 |  30 | 200 | 231 (10,11,12) ‹--|---       |      |
-     |  |  |          +-----+-----+-----+-----+             |   |      |     ---
-      --|--|-----» 7:4|   1 |  30 |  40 | 200 | 271 (13) --›    | {5®} |      |
-        |  |          +-----+-----+-----+-----+                 |      |      |
-         --|---› 8,9:5|   1 |  30 | 200 | 231 (14,15) ---------›       |      7¨  abstraction
-289        |          +-----+-----+-----+-----+-----+                  |      |
- |          ----› 10:6|  20 |   5 |  10 |  70 |  90 | 195 (19) --› Φ   | {6®} |
-  --------------------+-----+-----+-----+-----+-----+                  |     ---
-     67 --------› 11:7|   5 |   9 |  14 (20) --------› ¤               |      |
-     |                +-----+-----+-----+                              |      |
-     |  78 ‹----- 12:8|   9 |  60 |  40 | 109 (26) «------------  ✔️   |     11¨  polymorphism
-     |  |             +-----+-----+-----+                       |      |      |
-     |  |  86‹--- 13:9|   9 |  60 |  69 (27) «-- Δ19 (Rep Fork) | {2®} |      |
-     |  |  |          +-----+-----+-----+                       |      |     ---
-     |  |   ---› 14:10|   9 |  60 |  40 | 109 (28) -------------       |      |
-     |  |             +-----+-----+-----+                              |      |
-     |   ---› 15,18:11|   1 |  30 |  40 | 71 (29,30,31,32) ----------        13¨  inheritance
-329  |                +-----+-----+-----+                                     |
-  |   ‹--------- 19:12|  10 |  60 | {70} (36) ‹--------------------- Φ        |
-   -------------------+-----+-----+                                          ---
-    786 ‹------- 20:13|  90 |  90 (38) ‹-------------- ¤                      |
-     |                +-----+-----+                                           |
-     | 618 ‹- 21,22:14|   8 |  40 |  48 (40,41) ‹----------------------      17¨  class
-     |  |             +-----+-----+-----+-----+-----+                  |      |
-     |  | 594 ‹- 23:15|   8 |  40 |  70 |  60 | 100 | 278 (42) «--     |{6'®} |
-     |  |  |          +-----+-----+-----+-----+-----+             |    |     ---
-      --|--|-»24,27:16|   8 |  40 |  48 (43,44,45,46) ------------|----       |
-        |  |          +-----+-----+                               |           |
-         --|---› 28:17| 100 | {100} (50) ------------------------»           19¨  object
-168        |          +-----+                                                 |
-|         102 -› 29:18| 50  | 50(68) ---------> Δ18                           |
-----------------------+-----+                                                ---
+These three (3) number are [twin primes](https://en.wikipedia.org/wiki/Twin_prime). We called the pairs as _[True Prime Pairs](https://www.eq19.com/addition/file02.html#true-prime-pairs)_. Our scenario is mapping the distribution out of these pairs by taking the symmetrical behaviour of 36 as the smallest power (greater than 1) which is not a prime power.
+
+```tip
+The smallest square number expressible as the sum of **four (4) consecutive primes** in two ways (5 + 7 + 11 + 13 and 17 + 19) which are also **two (2) couples** of prime twins! _([Prime Curios!](https://en.wikipedia.org/wiki/1729_(number)](https://primes.utm.edu/curios/page.php?number_id=270)))_.
 ```
 
-The only different is, instead of an _[instance](https://gist.github.com/eq19/e9832026b5b78f694e4ad22c3eb6c3ef#building-the-instance)_, it will behave as an _[inside container](https://gist.github.com/eq19/c9bdc2bbe55f2d162535023c8d321831#deploying-containers)_, just like how spider built a home web as strong as steel but useless to cover them against a rainy day nor even a small breeze.
+```scss
+$True Prime Pairs:
+ (5,7), (11,13), (17,19)
+ 
+ layer|  i  |   f
+ -----+-----+---------
+      |  1  | 5
+   1  +-----+
+      |  2  | 7
+ -----+-----+---  } 36 » 6®
+      |  3  | 11
+   2  +-----+
+      |  4  | 13
+ -----+-----+---------
+      |  5  | 17
+   3  +-----+     } 36 » 6®
+      |  6  | 19
+ -----+-----+---------
+```
 
-[![default](https://user-images.githubusercontent.com/8466209/224466884-5ba87f02-e01d-45ca-a9c3-a1d535e83228.png)](https://gist.github.com/eq19/b9f901cda16e8a11dd24ee6b677ca288#mass-gap-%CE%B4)
+Thus in short this is all about a method that we called as the ***[19 vs 18 Scenario](https://www.eq19.com/grammar/identition/#the-77-principles)*** of mapping [the quantum way](https://www.google.com/search?q=eQuantum) within a huge of [primes objects](https://github.com/eq19) (5 to 19) by [lexering](https://en.wikipedia.org/wiki/Lexer_generator) (11) the un[grammar](https://en.wikipedia.org/wiki/Grammar)ed feed (7) and [parsering](https://en.wikipedia.org/wiki/Comparison_of_parser_generators) (13) across [syntax](https://en.wikipedia.org/wiki/Syntax) (17). 
 
-This would even close to the similar ability of human brain without undertanding of _[GAP](https://gist.github.com/eq19/e9832026b5b78f694e4ad22c3eb6c3ef#mass-vs-gap-%CE%B4)_ functionality between left and right of the human brain.
+***Φ(1,2,3) = Φ(6,12,18) = Φ(13,37,61)***
 
-## Final Theory
+```scss
+$True Prime Pairs:
+(5,7), (11,13), (17,19)
+ 
+layer | node | sub |  i  |  f
+------+------+-----+----------
+      |      |     |  1  | 
+      |      |  1  +-----+          
+      |  1   |     |  2  | (5)
+      |      |-----+-----+
+      |      |     |  3  |
+  1   +------+  2  +-----+----
+      |      |     |  4  |
+      |      +-----+-----+
+      |  2   |     |  5  | (7)
+      |      |  3  +-----+
+      |      |     |  6  |
+------+------+-----+-----+------      } (36)
+      |      |     |  7  |
+      |      |  4  +-----+
+      |  3   |     |  8  | (11)
+      |      +-----+-----+
+      |      |     |  9  |
+  2   +------|  5  +-----+-----
+      |      |     |  10 |
+      |      |-----+-----+
+      |  4   |     |  11 | (13)
+      |      |  6  +-----+
+      |      |     |  12 |
+------+------+-----+-----+------------------
+      |      |     |  13 |
+      |      |  7  +-----+
+      |  5   |     |  14 | (17)
+      |      |-----+-----+
+      |      |     |  15 |
+  3   +------+  8  +-----+-----       } (36)
+      |      |     |  16 |
+      |      |-----+-----+
+      |  6   |     |  17 | (19)
+      |      |  9  +-----+
+      |      |     |  18 |
+------|------|-----+-----+------
+```
 
-![](https://user-images.githubusercontent.com/8466209/207054380-9d1eca2c-88e8-418d-bc2f-6f065d72bcda.jpg)
+The main background is that, as you may aware, the prime number theorem describes the [asymptotic distribution](https://youtu.be/j5s0h42GfvM) of prime numbers which is still a major problem in mathematic. 
 
-![](https://user-images.githubusercontent.com/8466209/200247726-5fddd4ad-210b-436b-9f22-0b93be6d01b4.png)
+## Multiplication Zones
 
-![](https://user-images.githubusercontent.com/36441664/84536499-2cc2b680-ad18-11ea-926d-5b877b17afd4.jpg)
+Instead of a proved formula we came to a unique expression called ***zeta function***. This expression first appeared in a paper in 1737 entitled _Variae observationes circa series infinitas_. 
 
-![l9mo0z1dltu61](https://github.com/eq19/maps/assets/8466209/ac5f436f-ecd4-4cef-becc-6bb3365e7796)
+```tip
+This expression states that the sum of the zeta function is equal to the product of the reciprocal of one minus the reciprocal of primes to the powers. But what has this got to do with the primes?  The answer is in the following product taken over the primes p (discovered by _[Leonhard Euler](https://en.wikipedia.org/wiki/Leonhard_Euler)_):
+```
 
-![EU4RYL7UcAAzZN2](https://github.com/eq19/maps/assets/8466209/8430c02a-fb45-41cb-807d-b606f0619973)
+![zeta function](https://user-images.githubusercontent.com/8466209/219739322-ebdc1916-249a-49da-8ded-ce0fe1205550.png)
 
-![final-theory](https://github.com/eq19/maps/assets/8466209/b08ba16b-921d-4602-8d57-b5b2974ccec8)
+This issue is actually come from ***[Riemann hypothesis](https://youtu.be/zlm1aajH6gY)***, a conjecture about the distribution of complex zeros of the Riemann zeta function that is considered to be ***the most important*** of _[unsolved problems](https://en.wikipedia.org/wiki/List_of_unsolved_problems_in_mathematics)_ in pure mathematics.
 
-![](https://user-images.githubusercontent.com/8466209/200475393-f3e42f0b-d291-4f17-93c4-9bec6e6943de.png)
+```note
+In addition to the trivial roots, there also exist ***complex roots*** for real t. We find that the he first ten (10) non-trivial roots of the Riemann zeta function is occured when the values of t below 50. A plot of the values of ζ(1/2 + it) for t ranging from –50 to +50 is shown below. The roots occur each time ***the locus passes through the origin***. _([mathpages](https://www.mathpages.com/home/kmath738/kmath738.htm))_.
+```
 
-![HEXAHEDRONTORUS1](https://github.com/eq19/maps/assets/8466209/ce33a44d-7431-44b9-9073-902cbbcfc68b)
+[![trivial roots](https://user-images.githubusercontent.com/8466209/219828222-615a2037-dbcd-4412-95bf-740bb32094de.png)](https://www.mathpages.com/home/kmath738/kmath738.htm)
 
-![](https://user-images.githubusercontent.com/8466209/200472044-dab44257-7c9a-4a91-82bb-c90cb7143e91.png)
+Meanwhile obtaining the non complex numbers it is easier to look at a graph like the one below which shows Li(x) (blue), R(x) (black), π(x) (red) and x/ln x (green); and then proclaim "R(x) is the best estimate of π(x)." Indeed it is for that range, but as we mentioned above, Li(x)-π(x) changes sign infinitely often, and near where it does, Li(x) would be the best value.
 
+[![non complex numbers](https://user-images.githubusercontent.com/8466209/219214486-e6412fb0-d190-45ae-990f-524532661444.png)](https://primes.utm.edu/howmany.html#better)
+
+And we can see in the same way that the function Li(x)-(1/2)Li(x1/2) is 'on the average' a better approximation than Li(x) to π(x); but no importance can be attached to the latter terms in Riemann's formula even by repeated averaging.
+
+## Exponentiation Zones
+
+The problem is that the contributions from the non-trivial zeros at times swamps that of any but the main terms in these expansions.
+
+```warning
+A. E. Ingham says it this way: Considerable importance was attached formerly to a function suggested by Riemann as an approximation to π(x)... This function represents π(x) with astonishing accuracy for all values of x for which π(x) has been calculated, but we now see that its superiority over Li(x) ***is illusory***... and for special values of x (as large as we please) the one approximation will deviate as widely as the other from the true value _([primes.utm.edu](https://primes.utm.edu/howmany.html#better))_.
+```
+
+[![howmany primes](https://user-images.githubusercontent.com/36441664/87958552-dea18f80-cadb-11ea-9499-6c2ee580a5ca.png)](https://primes.utm.edu/howmany.html#pnt)
+
+Moreover in it was verified numerically, in a rigorous way using interval arithmetic, that _[The Riemann hypothesis is true up to 3 · 10^12](https://arxiv.org/pdf/2004.09765.pdf)_. That is, all zeroes β+iγ of the Riemann zeta-function with 0<γ≤3⋅1012 have β=1/2.
+
+```danger
+We have Λ ≤ 0.2. The next entry is conditional on taking H a little higher than 10*13, which of course, is not achieved by Theorem 1. This would enable one to prove Λ < 0.19. Given that our value of H falls between the entries in this table, it is possible that some extra decimals could be wrought out of the calculation. We have not pursued this _([arXiv:2004.09765](https://arxiv.org/abs/2004.09765))_.
+```
+
+[![functional equation](https://user-images.githubusercontent.com/8466209/219715694-751fe538-378d-4f58-ae82-ac9e6823ad65.png)](https://arxiv.org/pdf/2004.09765.pdf)
+
+This Euler formula represents the distribution of a group of numbers that are positioned at regular intervals on a straight line to each other. Riemann later extended the definition of zeta(s) to all complex numbers (***except the simple pole at s=1 with residue one***). Euler's product still holds if the real part of s is greater than one. Riemann derived the functional equation of zeta function.
+
+```danger
+The Riemann zeta function has the trivial zeros at -2, -4, -6, ... (the poles of gamma(s/2)).  Using the Euler product (with the functional equation) it is easy to show that all the other zeros are in the critical strip of non-real complex numbers with 0 < Re(s) < 1, and that they are symmetric about the critical line Re(s)=1/2. The unproved Riemann hypothesis is that all of the nontrivial zeros are actually on the critical line _([primes.utm.edu](https://primes.utm.edu/notes/rh.html))_.
+```
+
+[![zeta function](https://user-images.githubusercontent.com/8466209/219720444-e5ba30ac-e000-4c85-8678-186676b93d2b.png)](https://primes.utm.edu/notes/rh.html)
+
+If both of the above statements are true then mathematically this Riemann Hypothesis is proven to be incorrect because it only applies to certain cases or limitations. So first of all the basis of the Riemann Hypothesis has to be considered.
+
+```warning
+The solution is not only to prove Re(z)= 1/2 but also to calculate ways for the imaginary part of the complex root of ζ(z)=0 and also to solve the functional equations. _([Riemann Zeta - pdf](https://www.maths.tcd.ie/pub/HistMath/People/Riemann/Zeta/EZeta.pdf))_
+```
+
+[![Riemann hypothesis](https://user-images.githubusercontent.com/8466209/218374273-729fee09-5480-4fb3-a3a6-0dc050bdbe26.png)](https://en.wikipedia.org/wiki/Riemann_hypothesis)
+
+On the other hand, the possibility of obtaining the function of the distribution of prime numbers shall go backwards since it needs significant studies to be traced.
+
+Or may be [start again from the Euler Function](https://youtu.be/FCpRl0NzVu4).
+
+## Identition Zones
+
+_[Freeman Dyson](https://en.wikipedia.org/wiki/Freeman_Dyson#Quantum_physics_and_prime_numbers)_ discovered an intriguing connection between quantum physics and [Montgomery's pair correlation conjecture](https://en.wikipedia.org/wiki/Montgomery%27s_pair_correlation_conjecture) about the zeros of the [zeta function](https://gist.github.com/eq19/e9832026b5b78f694e4ad22c3eb6c3ef#zeta-function) which dealts with the distribution of primes.
+
+```note
+The Mathematical Elementary Cell 30 (***MEC30***) standard _[unites](https://www.eq19.com/multiplication/12.html#entrypoint-of-momentum-spin-3)_ the mathematical and physical results of 1972 by _the mathematician Hugh Montgomery and the physicist Freeman Dyson_ and thus reproduces energy distribution in systems as a path plan ***more accurately than a measurement***. _([Google Patent DE102011101032A9](https://patents.google.com/patent/DE102011101032A9/en#similarDocuments))_
+```
+
+[![The Mathematical Elementary Cell 30](https://user-images.githubusercontent.com/36441664/74366957-992db780-4e03-11ea-8f26-cca32bd26003.png)](https://patentimages.storage.googleapis.com/6f/e3/f0/b8f7292f1f2749/DE102011101032A9.pdf)
+
+The path plan assume that a symmetric distribution of prime numbers with equal axial lengths from a ***middle zero axis = 15*** is able to determine the distribution of primes in a given number space. This assumption finally bring us to the equation of ***[Euler's identity](https://en.wikipedia.org/wiki/Euler%27s_identity)***. 
+
+```note
+Euler's identity is considered to be an exemplar of deep mathematical beauty as it shows a profound connection between the most fundamental numbers. Three (3) of the basic arithmetic operations occur exactly once each: ***addition***, ***multiplication***, and ***exponentiation*** _([Wikipedia](https://en.wikipedia.org/wiki/Euler%27s_identity))_.
+```
+
+[![Euler's identity](https://user-images.githubusercontent.com/8466209/219584666-703f4584-db7c-4f2d-9714-f52067869ef3.png)](https://en.wikipedia.org/wiki/Euler%27s_identity)
+
+The finiteness position of Euler's identity by the said _MEC30_ opens up the possibility of accurately representing the self-similarity based on the distribution of _[True Prime Pairs](https://www.eq19.com/addition/file02.html#true-prime-pairs)_ so that all number would belongs together with [their own identitities](https://www.eq19.com/identition/). 
+
+```tip
+{{ site.github.latest_release.body }}
+```
+
+[![DE102011101032A9.pdf](https://user-images.githubusercontent.com/36441664/74591731-f5cfe300-504c-11ea-9e04-d814c57aa969.png)](https://www.eq19.com/exponentiation/#parsering-structure)
+
+Nothing is going to be easly about the nature of prime numbers but they demonstrably congruent to something organized. Let's discuss starting with the _[addition zones](https://www.eq19.com/addition/)_.
+
+**[eQuantum Project](https://github.com/eq19)**   
+Copyright © 2023-2024
+
+Reference:
+* [Riemann Zeta](https://commons.wikimedia.org/wiki/File:RiemannZeta_Zeros.svg)
+* [Mersenne Prime](https://en.wikipedia.org/wiki/Mersenne_prime)
+* [The Prime Hexagon](https://youtu.be/fQL4KRH3wUQ)
+* [The Primes Demystified](https://www.primesdemystified.com/First1000Primes.html)
